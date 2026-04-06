@@ -1,0 +1,154 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.modal-contacts-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.modal-contact-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-content input {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  font-size: 16px;
+  background-color: var(--lg);
+  margin-bottom: 10px;
+}
+
+/* Стили для тонкого скроллбара */
+.modal-contacts-list::-webkit-scrollbar {
+  width: 6px; /* Ширина скроллбара */
+}
+
+.modal-contacts-list::-webkit-scrollbar-thumb {
+  background-color: #ccc; /* Цвет ползунка */
+  border-radius: 10px; /* Закруглённые края */
+}
+
+.modal-contacts-list::-webkit-scrollbar-track {
+  background-color: #f0f0f0; /* Цвет фона скроллбара */
+  border-radius: 10px;
+}
+
+.chat-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  align-self: flex-end;
+  cursor: pointer;
+}
+
+.chat-messages {
+  margin: 20px 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.message-input-modal{
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+  "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+  sans-serif;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 14px;
+  padding: 10px;
+  background-color: var(--lg);
+  margin-bottom: 10px;
+}
+
+.send-mod-icon img{
+  width: 24px;
+  height: 24px;
+}
+
+.send-message-button{
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+}
+
+.send-message-button:disabled{
+  visibility: hidden;
+}
+
+.cancel-request-button{
+  border-radius: 20px;
+  padding: 10px 14px;
+  outline: none; 
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.send-request-button{
+  border-radius: 20px;
+  padding: 11px;
+  outline: none; 
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
